@@ -1,0 +1,3 @@
+assets/fixtures.gz wurde aus den Lampendefinitionen von Q Light Controller Plus (QLC+) umgewandelt.
+https://github.com/mcallegari/qlcplus - Copyright (c) die QLC+-Autoren, Apache License 2.0 (siehe LICENSE-APACHE-2.0.txt).
+Geaendert: auf Hersteller, Modell, Typ, Modus und Kanalbelegung reduziert (tools/convert_qlc.py).
